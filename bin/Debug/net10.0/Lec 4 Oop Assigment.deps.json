@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Lec 4 Oop Assigment/1.0.0": {
+        "runtime": {
+          "Lec 4 Oop Assigment.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Lec 4 Oop Assigment/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

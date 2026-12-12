@@ -1,0 +1,15 @@
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec 4 Oop Assigment\bin\Debug\net10.0\Lec 4 Oop Assigment.exe
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec 4 Oop Assigment\bin\Debug\net10.0\Lec 4 Oop Assigment.deps.json
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec 4 Oop Assigment\bin\Debug\net10.0\Lec 4 Oop Assigment.runtimeconfig.json
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec 4 Oop Assigment\bin\Debug\net10.0\Lec 4 Oop Assigment.dll
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec 4 Oop Assigment\bin\Debug\net10.0\Lec 4 Oop Assigment.pdb
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec 4 Oop Assigment\obj\Debug\net10.0\Lec 4 Oop Assigment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec 4 Oop Assigment\obj\Debug\net10.0\Lec 4 Oop Assigment.AssemblyInfoInputs.cache
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec 4 Oop Assigment\obj\Debug\net10.0\Lec 4 Oop Assigment.AssemblyInfo.cs
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec 4 Oop Assigment\obj\Debug\net10.0\Lec 4 Oop Assigment.csproj.CoreCompileInputs.cache
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec 4 Oop Assigment\obj\Debug\net10.0\Lec 4 Oop Assigment.dll
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec 4 Oop Assigment\obj\Debug\net10.0\refint\Lec 4 Oop Assigment.dll
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec 4 Oop Assigment\obj\Debug\net10.0\Lec 4 Oop Assigment.pdb
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec 4 Oop Assigment\obj\Debug\net10.0\Lec 4 Oop Assigment.genruntimeconfig.cache
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec 4 Oop Assigment\obj\Debug\net10.0\ref\Lec 4 Oop Assigment.dll
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec 4 Oop Assigment\obj\Debug\net10.0\Lec 4 Oo.87B17CF5.Up2Date
